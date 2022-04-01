@@ -1,6 +1,4 @@
 # Sprint Retrospective #1
-[AWS배포](https://dhrjfx841etu6.cloudfront.net/)
-
 
 ## 이번 주 나의 스프린트(스터디)는 어땠는가
 - 잘한 것은 무엇인가? 🔥공부 의지🔥, 프로젝트 계획을 디테일하게 세워봄, 배운 내용 정리, 에러 상황 및 해결 방법 기록으로 남기기.
